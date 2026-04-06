@@ -1,0 +1,23 @@
+.main-container{
+  text-align: center;
+  background-color: gray;
+  padding: 15px;
+  box-shadow: 2px 5px 5px 3px gray;
+
+}
+.main-container p {
+  font-size: large;
+}
+.sub-container{
+  text-align: center;
+}
+
+.sub-container p {
+  color: yellow;
+  font-weight: bold;
+  font-size: larger;
+}
+.note{
+  color: white;
+  font-weight: bold;
+}
